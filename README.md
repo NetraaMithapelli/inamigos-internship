@@ -19,6 +19,10 @@ internship-task/
 └── index.html
 ```
 
+## Live Demo
+
+View the deployed project: https://inamigos-internship-sooty.vercel.app
+
 ## Acknowledgements
 
 Thank you to InAmigos Foundation for the opportunity to complete this internship task.
